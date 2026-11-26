@@ -13,7 +13,7 @@
       --surface:  #252528;
       --border:   #3a3a3e;
       --text:     #e0dede;
-      --muted:    #888886;
+      --muted:    #939391;
       --accent:   #b0a5e8;
       --accent-h: #bdb9f0;
       --radius:   6px;
@@ -231,6 +231,8 @@
 
     .pub-item a { color: var(--accent); text-decoration: none; }
     .pub-item a:hover { color: var(--accent-h); }
+    .pub-item .pub-title a { color: var(--text); transition: color 0.15s; }
+    .pub-item .pub-title a:hover { color: var(--accent-h); }
 
     .badge {
       display: inline-block;
@@ -357,7 +359,7 @@
           <div class="research-area-body">
             <h3>Experimental design for biological data</h3>
             <p>
-              My current work focuses on experimental design algorithms tailored to distributional data and conditional generative model that predict such outcomes. It accelearates the discovery with heterogeneous experimental outcomes, including single-cell perturbation experiments.
+              My current work focuses on experimental design algorithms, including <a href="https://openreview.net/pdf?id=WioQm89GJJ" target="_blank" rel="noopener">those tailored to distributional data and conditional generative model that predict distributions</a>. It accelearates the discovery with heterogeneous and uncertain experimental outcomes, including single-cell perturbation experiments.
             </p>
           </div>
         </div>
@@ -402,17 +404,20 @@
 
         <div class="pub-item">
           <p class="pub-title">
-            Active Learning of Conditional Generative Models via the Transport Neural Tangent Kernel
-            <span class="badge">NeurIPS 2026</span>
+            <a href="https://openreview.net/pdf?id=WioQm89GJJ" target="_blank" rel="noopener">
+              Active Learning of Conditional Generative Models via the Transport Neural Tangent Kernel
+            </a>
+            <span class="badge hl">NeurIPS 2026</span>
           </p>
           <p>Ryu J., Cho K., &amp; Lopez R.</p>
         </div>
 
         <div class="pub-item">
           <p class="pub-title">
-            LDLR variant classification through activity-normalized prime editing screening
+            <a href="https://doi.org/10.1161/CIRCULATIONAHA.125.078585" target="_blank" rel="noopener">
+              LDLR variant classification through activity-normalized prime editing screening
+            </a>
             <span class="badge hl">Circulation 2026</span>
-            <span class="badge">In press</span>
           </p>
           <p>Zhou P., Simon M., et al., Ryu J., et al., &amp; Sherwood R.</p>
         </div>
